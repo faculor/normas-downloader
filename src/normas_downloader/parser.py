@@ -4,7 +4,7 @@ from typing import Literal, NamedTuple
 
 from bs4 import BeautifulSoup, NavigableString, Tag
 
-BLOQUES = set('p div br li ul ol table tr td th h1 h2 h3 h4 h5 h6 center hr blockquote'.split())
+BLOQUES = set(['p', 'div', 'br', 'li', 'ul', 'ol', 'table', 'tr', 'td', 'th', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'center', 'hr', 'blockquote'])
 IGNORAR = {'script', 'style', 'header', 'map'}
 MARCADORES = {'INDICE', 'INDICE TEMATICO'}
 IDENTIFICADOR = re.compile(r'^(?:TEXTO ACTUALIZADO DE LA )?(LEY|DECRETO|RESOLUCION)\s+(?:N[°º.]?\s*)?([0-9][0-9./-]*)')
@@ -213,7 +213,7 @@ def separar_indice(segmentos: list[dict]) -> ResultadoParser:
 
     return ResultadoParser(
         cuerpo=segmentos[:corte] + segmentos[fin:],
-        indice=segmentos[inicio:fin],
+        indice=segmentos[corte:fin],
         estado_indice='separado',
         advertencias=[],
     )
