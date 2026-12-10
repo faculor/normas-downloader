@@ -17,3 +17,5 @@ dist/
 !/data/processed/.gitkeep
 /data/experiments/
 /notebooks/data/
+# Notebooks de exploración y desarrollo
+/notebooks/
