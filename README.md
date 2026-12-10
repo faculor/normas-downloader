@@ -73,3 +73,15 @@ Proyecto de Facundo Lorenzo, desarrollado como ejercicio de programación y proc
 ## Licencia
 
 MIT (véase `LICENSE`, una vez aprobada por el autor). La licencia se refiere al código del proyecto, no a los documentos descargados ni a contenidos de terceros.
+
+## Uso responsable y condiciones legales
+
+Normas Downloader es un proyecto independiente, de carácter educativo, que no posee vinculación institucional con InfoLEG ni con el Ministerio de Justicia de la Nación.
+
+La herramienta está diseñada para la descarga individual de documentos normativos de acceso público, a solicitud del usuario, y no para la extracción masiva de bases de datos.
+
+Su utilización debe respetar las condiciones de acceso al sitio de origen, las restricciones técnicas aplicables y la normativa vigente sobre acceso a la información pública y propiedad intelectual.
+
+Los documentos generados identifican su fuente y la URL de origen mediante metadatos YAML.
+
+La licencia MIT del proyecto comprende exclusivamente su código fuente y no pretende extenderse a los contenidos obtenidos de terceros.
